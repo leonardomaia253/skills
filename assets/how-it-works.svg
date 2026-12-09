@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="100%" role="img" aria-label="Como funciona o uso das skills no dia a dia">
+  <defs>
+    <style>
+      .box-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #f8fafc; }
+      .box-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 400; font-size: 12px; fill: #94a3b8; }
+      .step-num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; font-size: 12px; fill: #0f172a; }
+      .flow-line { stroke-dasharray: 6 6; animation: dash 1.5s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="166" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Step 1 -->
+  <g transform="translate(28, 28)">
+    <rect x="0" y="0" width="240" height="114" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.6" />
+    <circle cx="24" cy="24" r="12" fill="#38bdf8" />
+    <text x="20" y="28" class="step-num">1</text>
+    <text x="46" y="29" class="box-title">Copie a Skill</text>
+    <text x="16" y="58" class="box-desc">Coloque a pasta em .agents/skills/</text>
+    <text x="16" y="76" class="box-desc">no seu projeto ou globalmente em</text>
+    <text x="16" y="94" class="box-desc" fill="#38bdf8">~/.gemini/config/skills/</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="274" y1="85" x2="326" y2="85" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+  <polygon points="324,80 332,85 324,90" fill="#38bdf8" />
+
+  <!-- Step 2 -->
+  <g transform="translate(334, 28)">
+    <rect x="0" y="0" width="240" height="114" rx="10" fill="#161b22" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.6" />
+    <circle cx="24" cy="24" r="12" fill="#818cf8" />
+    <text x="20" y="28" class="step-num">2</text>
+    <text x="46" y="29" class="box-title">Ativação Inteligente</text>
+    <text x="16" y="58" class="box-desc">O agente lê o YAML frontmatter e</text>
+    <text x="16" y="76" class="box-desc">ativa o SKILL.md sob demanda</text>
+    <text x="16" y="94" class="box-desc" fill="#818cf8">sem poluir o contexto.</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="580" y1="85" x2="632" y2="85" stroke="#34d399" stroke-width="2" class="flow-line" />
+  <polygon points="630,80 638,85 630,90" fill="#34d399" />
+
+  <!-- Step 3 -->
+  <g transform="translate(640, 28)">
+    <rect x="0" y="0" width="232" height="114" rx="10" fill="#161b22" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.6" />
+    <circle cx="24" cy="24" r="12" fill="#34d399" />
+    <text x="20" y="28" class="step-num">3</text>
+    <text x="46" y="29" class="box-title">Entrega Production-Ready</text>
+    <text x="16" y="58" class="box-desc">Código alinhado com segurança,</text>
+    <text x="16" y="76" class="box-desc">performance, padrões modernos e</text>
+    <text x="16" y="94" class="box-desc" fill="#34d399">checklists de validação.</text>
+  </g>
+</svg>
