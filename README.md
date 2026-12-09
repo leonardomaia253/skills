@@ -74,15 +74,37 @@ seu-projeto/
 ```
 
 #### Opção B — Global (Em todos os seus projetos)
-Copie as skills para `~/.gemini/config/skills/` para deixá-las disponíveis automaticamente em qualquer workspace da sua máquina:
+Copie as skills para o diretório global do seu agente para deixá-las disponíveis automaticamente em qualquer workspace:
 
 ```bash
+# Antigravity
 mkdir -p ~/.gemini/config/skills
 cp -r /caminho/para/skills/Backend/Technology/nodejs ~/.gemini/config/skills/
+
+# Claude Code
+mkdir -p ~/.claude/skills
+cp -r /caminho/para/skills/Backend/Technology/nodejs ~/.claude/skills/
+
+# Codex
+mkdir -p ~/.codex/skills
+cp -r /caminho/para/skills/Backend/Technology/nodejs ~/.codex/skills/
 ```
 
 #### Opção C — Uso Direto por Devs (Checklist de Code Review)
 Mesmo sem agente de IA, abra o `SKILL.md` da tecnologia antes de abrir um Pull Request ou configurar um ambiente e valide o **Checklist de Validação** no final de cada arquivo.
+
+---
+
+## 🤖 Compatibilidade Multi-Agente
+
+Todas as skills seguem o padrão aberto `<skill>/SKILL.md` com frontmatter YAML (`name` e `description`), sem depender de ferramentas exclusivas de um único agente. Isso permite usá-las em múltiplas ferramentas:
+
+| Agente / Ferramenta | Caminho no Projeto (Workspace) | Caminho Global (Máquina) | Compatibilidade |
+| :--- | :--- | :--- | :--- |
+| **Antigravity** | `.agents/skills/<skill>/SKILL.md` | `~/.gemini/config/skills/<skill>/SKILL.md` | ✅ Nativo (`SKILL.md`) |
+| **Claude Code** | `.claude/skills/<skill>/SKILL.md` | `~/.claude/skills/<skill>/SKILL.md` | ✅ Nativo (`SKILL.md`) |
+| **Codex** | `.agents/skills/<skill>/SKILL.md` | `~/.codex/skills/<skill>/SKILL.md` | ✅ Nativo (`SKILL.md`) |
+| **Cursor / Windsurf / Copilot / Gemini CLI** | `.cursor/rules/`, `AGENTS.md`, `GEMINI.md` ou `@SKILL.md` | Regras globais / `GEMINI.md` | ✅ Portável (Markdown puro) |
 
 ---
 
